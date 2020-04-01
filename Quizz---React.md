@@ -1,3 +1,21 @@
 ## Which benefit applies to Controlled Components that doesn't apply to "uncontrolled" components?
 Controlled Components allow you to update your UI based on the form itself
 
+
+## Can be the code bellow put into Stateless Functional Component?
+```
+    <form onSubmit={this.addItem}>
+      <input
+        type="text"
+        placeholder="Enter New Item"
+        value={this.state.value}
+        onChange={this.handleChange}
+      />
+      <button disabled={this.inputIsEmpty()}>Add</button>
+    </form>
+``` 
+
+Cannot be a Stateless Functional
+Component because forms in React are Controlled Components, meaning React
+manages the data that's rendered on the screen when someone types something into
+the form and what to do with that data.
