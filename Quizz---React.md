@@ -19,3 +19,13 @@ Cannot be a Stateless Functional
 Component because forms in React are Controlled Components, meaning React
 manages the data that's rendered on the screen when someone types something into
 the form and what to do with that data.
+
+
+### this.state should not be used to calculate the next state
+```
+// CORRECT: Use the updater function form to access prevState
+
+this.setState((prevState, props) => ({
+  orders: prevState.orders + props.increment
+}));
+```
