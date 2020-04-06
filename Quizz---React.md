@@ -29,3 +29,6 @@ this.setState((prevState, props) => ({
   orders: prevState.orders + props.increment
 }));
 ```
+
+### In case of developing a new feature how do you proceed in React?
+Remember that React favours composing components together. So we want to create our new piece of UI as a standalone component and use composition to include it in another component.
