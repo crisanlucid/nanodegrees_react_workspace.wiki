@@ -1,3 +1,12 @@
+
+## What resources can you recommend to build a diagram with React?
+
+* Data Flow Diagram [[video]](https://www.youtube.com/watch?v=hO8u07-WTOk)
+
+* Example Flow Data Diagram with React [[picture]](https://medium.com/@kenlynterai/data-handling-in-reactjs-c53f66b45309)
+
+* Tools: [[google draw]](https://docs.google.com/drawings)
+
 ## Which benefit applies to Controlled Components that doesn't apply to "uncontrolled" components?
 Controlled Components allow you to update your UI based on the form itself
 
