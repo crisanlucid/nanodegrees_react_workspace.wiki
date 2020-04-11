@@ -46,5 +46,5 @@ Remember that React favours composing components together. So we want to create 
 ### Every time when you are typing into the search bar, the cursor disappears, and in React world, that will be a sign of unexpected component re-rendering
 
  render props instead of component props to avoid the unnecessary component render
-https://reacttraining.com/react-router/web/api/Route/render-func
-https://reacttraining.com/react-router/web/api/Route/component
+* https://reacttraining.com/react-router/web/api/Route/render-func
+* https://reacttraining.com/react-router/web/api/Route/component
