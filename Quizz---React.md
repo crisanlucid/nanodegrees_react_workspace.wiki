@@ -48,3 +48,11 @@ Remember that React favours composing components together. So we want to create 
  render props instead of component props to avoid the unnecessary component render
 * https://reacttraining.com/react-router/web/api/Route/render-func
 * https://reacttraining.com/react-router/web/api/Route/component
+
+### How to create a Component in React app?
+
+the Single Responsibility Principle is a great strategy; A component should only do one thing. In the case of growing, it should be decomposed into smaller components
+
+### How to use Components in your advantage?
+
+Isolate specific sections of the app, either as access data(containers) or focus on UI (presentational)
