@@ -14,5 +14,5 @@ Remember, that doing a shallow copy of the top level is not sufficient - [nested
 1. Determine the similarities and the differences between the architecture of the different examples.
 1. Practice your new skills.
 
-Further Research:
+Further Research: tutorial and resource links I've collected on React, Redux, ES6
 [Compilation of React & Redux Links by Mark Erikson](https://github.com/markerikson/react-redux-links)
