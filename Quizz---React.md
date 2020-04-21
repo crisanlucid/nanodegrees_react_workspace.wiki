@@ -56,3 +56,26 @@ the Single Responsibility Principle is a great strategy; A component should only
 ### How to use Components in your advantage?
 
 Isolate specific sections of the app, either as access data(containers) or focus on UI (presentational)
+
+
+#### How to redirect from Login page back to previews URL ?
+
+using programmatically  redirect
+
+```
+import { withRouter } from "react-router-dom";
+
+const Login = (props) => {
+  handleLogin = (event) => {};
+  return (
+    <div>
+      ...
+      {/* HTML FORM GOES THERE*/}
+    </div>
+  );
+};
+
+export default withRouter(connect()(Login));
+```
+
+
